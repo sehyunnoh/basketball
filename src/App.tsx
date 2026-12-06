@@ -4,6 +4,7 @@ import { Browse } from './pages/Browse'
 import { Category } from './pages/Category'
 import { Home } from './pages/Home'
 import { NotFound } from './pages/NotFound'
+import { Resources } from './pages/Resources'
 import { Search } from './pages/Search'
 import { SkillDetail } from './pages/SkillDetail'
 
@@ -23,6 +24,7 @@ const router = createBrowserRouter(
       { path: 'browse', element: <Browse /> },
       { path: 'category/:categoryId', element: <Category /> },
       { path: 'skill/:skillId', element: <SkillDetail /> },
+      { path: 'resources', element: <Resources /> },
       { path: 'search', element: <Search /> },
       { path: '*', element: <NotFound /> },
     ],

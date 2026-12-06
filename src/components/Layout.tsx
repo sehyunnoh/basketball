@@ -6,6 +6,16 @@ const NAV = [
   { to: '/', label: 'Home', icon: <path d="M3 10.5 12 3l9 7.5V21h-6v-7H9v7H3z" /> },
   { to: '/browse', label: 'Contents', icon: <path d="M4 6h16M4 12h16M4 18h16" /> },
   {
+    to: '/resources',
+    label: 'Links',
+    icon: (
+      <>
+        <path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1" />
+        <path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1" />
+      </>
+    ),
+  },
+  {
     to: '/search',
     label: 'Search',
     icon: (

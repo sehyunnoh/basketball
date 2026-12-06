@@ -30,6 +30,11 @@ export const browseMeta = (count: number): PageMeta => ({
   description: `All ${count} basketball skills, by category and level.`,
 })
 
+export const resourcesMeta = (): PageMeta => ({
+  title: 'Useful Basketball Links — Basketball',
+  description: 'Hand-picked outside sites and channels for basketball drills and skills.',
+})
+
 function setMeta(name: string, content: string) {
   document.querySelector(`meta[name="${name}"]`)?.setAttribute('content', content)
 }

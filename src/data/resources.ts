@@ -1,0 +1,21 @@
+export interface Resource {
+  id: string
+  name: string
+  url: string
+  /** Where it lives, shown as a small label (e.g. "YouTube Shorts"). */
+  kind: string
+  /** What it is good for when practising with the kids. */
+  description: string
+}
+
+/** Outside sites worth bookmarking. Add new entries to the end of the list. */
+export const RESOURCES: Resource[] = [
+  {
+    id: 'jaehyeoniiiii-shorts',
+    name: 'jaehyeoniiiii',
+    url: 'https://www.youtube.com/@jaehyeoniiiii/shorts',
+    kind: 'YouTube Shorts',
+    description:
+      'Short clips of a wide variety of moves and skills — handy for picking something new to practise with the kids.',
+  },
+]

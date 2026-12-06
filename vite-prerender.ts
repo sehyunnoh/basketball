@@ -47,6 +47,7 @@ export function prerender(base: string): Plugin {
         const pages: { path: string; title: string; description: string }[] = [
           { path: '', title: seo.SITE_TITLE, description: seo.SITE_DESCRIPTION },
           { path: 'browse/', ...seo.browseMeta(SKILLS.length) },
+          { path: 'resources/', ...seo.resourcesMeta() },
           ...PUBLISHED_CATEGORIES.map((c: any) => ({
             path: `category/${c.id}/`,
             ...seo.categoryMeta(c, skillsInCategory(c.id).length),
