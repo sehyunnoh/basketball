@@ -18,4 +18,11 @@ export const RESOURCES: Resource[] = [
     description:
       'Short clips of a wide variety of moves and skills — handy for picking something new to practise with the kids.',
   },
+  {
+    id: 'thatstough-shorts',
+    name: '댓츠터프',
+    url: 'https://www.youtube.com/@%EB%8C%93%EC%B8%A0%ED%84%B0%ED%94%84/shorts',
+    kind: 'YouTube Shorts',
+    description: 'Another shorts channel with basketball clips to pick practice ideas from.',
+  },
 ]
