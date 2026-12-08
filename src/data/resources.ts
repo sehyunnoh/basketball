@@ -25,4 +25,11 @@ export const RESOURCES: Resource[] = [
     kind: 'YouTube Shorts',
     description: 'Another shorts channel with basketball clips to pick practice ideas from.',
   },
+  {
+    id: 'kim-skill-shorts',
+    name: 'kim_skill_',
+    url: 'https://www.youtube.com/@kim_skill_/shorts',
+    kind: 'YouTube Shorts',
+    description: 'Skill-focused shorts channel — more clips to borrow moves and drills from.',
+  },
 ]
