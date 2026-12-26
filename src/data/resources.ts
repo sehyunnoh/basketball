@@ -32,4 +32,11 @@ export const RESOURCES: Resource[] = [
     kind: 'YouTube Shorts',
     description: 'Skill-focused shorts channel — more clips to borrow moves and drills from.',
   },
+  {
+    id: 'mr-crossover-cb',
+    name: 'mr_crossover_cb',
+    url: 'https://www.youtube.com/@mr_crossover_cb',
+    kind: 'YouTube',
+    description: 'Basketball channel to look through for crossover and ball-handling ideas.',
+  },
 ]
